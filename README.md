@@ -1,34 +1,12 @@
-# Group 202612-6: Product Pain Points from Customer Reviews
-
-**Authors:** Yijing Zhang (yz5049) and Zuer Weng (zw3118), Columbia EECS E6893.
-
-## Download the complete source
-
-The complete source code, original notebooks, review samples, reference labels, frozen predictions, evaluation outputs and figures are in [Headphone_Project_Source.zip](Headphone_Project_Source.zip). The archive preserves all folders and contains no virtual environment or Git history.
-
-Extract the archive and run from its `GitHub_Submission` folder:
-
-```sh
-unzip Headphone_Project_Source.zip
-cd GitHub_Submission
-python3 evaluation/evaluate_final.py
-python3 -m pip install -r requirements-evaluation.txt
-python3 scripts/plot_results.py
-```
-
-The evaluator needs no model download, GPU or API key. Primary macro-F1: baseline **0.490**, LLM **0.489**, on the same **218** test reviews.
-
-The full package documentation follows.
-
----
-
 # Product Pain Points from Customer Reviews
 
-Columbia E6893 final project — Yijing Zhang (yz5049) and Zuer Weng (zw3118).
+Columbia E6893 final project, Group 202612-6 — Yijing Zhang (yz5049) and Zuer Weng (zw3118).
 
 Compare keyword rules and LLM extraction for battery, sound, comfort, connectivity, and durability complaints in Amazon headphone-related reviews.
 
 ## Quick reproduction (CPU, no model download)
+
+Clone or download this repository and run the following commands from its root directory. All code and evaluation inputs are stored as ordinary files; no source archive needs to be extracted.
 
 Python 3.10+ is recommended. The evaluator uses only the Python standard library.
 
