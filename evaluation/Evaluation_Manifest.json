@@ -1,0 +1,16 @@
+{
+  "n_test_reviews": 218,
+  "excluded_reviews": 6,
+  "n_aspect_decisions": 1090,
+  "n_prediction_rows": 400,
+  "llm_schema_invalid": 29,
+  "llm_schema_valid": 189,
+  "label_source": "AI drafted, human review reported by user",
+  "label_sha256": "f24ee60e055d5508b9bef1df237ba07aadedac6d5dbc6b47614ce863c89b5a26",
+  "prediction_sha256": "8722ff04f337edefb5684c715ad3b1f7dc42bbf0c2912d880b9a7e8daac43653",
+  "labels_modified_after_reading_predictions": false,
+  "prediction_source": "https://drive.google.com/file/d/12gKjvXNkE-MMax5ZxP9XdhGPn9-RgIcv/view",
+  "prediction_modified_time": "2026-12-08T22:46:15.288Z",
+  "model_version_and_prompt": "Not provided; not independently verified",
+  "notes": "Main scenario counts negative and mixed as a negative-aspect prediction. No post-hoc alias remapping, evidence filtering or reparsing of raw generations. Invalid entries extract no negative; failures remain in denominator. Shared-valid-subset and strict-negative scenarios are sensitivity analyses, not replacements for primary scores."
+}

@@ -1,0 +1,7 @@
+﻿scenario,method,n_reviews,macro_f1
+all_218_negative_or_mixed,baseline,218,0.4897257713637896
+all_218_negative_or_mixed,llm,218,0.48934619248543304
+all_218_negative_only,baseline,218,0.4897257713637896
+all_218_negative_only,llm,218,0.5167444405810213
+common_schema_valid_subset,baseline,189,0.5034603407656911
+common_schema_valid_subset,llm,189,0.519438389949755
