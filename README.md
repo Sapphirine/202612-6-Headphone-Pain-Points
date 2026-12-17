@@ -49,6 +49,6 @@ The original notebooks configure `Qwen/Qwen2.5-3B-Instruct`, greedy generation a
 ## Contributions and AI assistance
 
 Zuer Weng (zw3118) developed the data-collection, cleaning, keyword-baseline, LLM-inference and Spark-aggregation notebooks and generated the predictions. Yijing Zhang (yz5049) integrated the code from Parts A and B, checked product eligibility and manually assigned aspect-level complaint labels. Also she conducted the final evaluation and sensitivity analysis, compared model errors, visualized the results and created the PowerPoint slides for both project presentations. Both authors interpreted the findings and reviewed the final report.
-The team used AI tools to help prepare and debug code, analyze results, write the report and prepare presentations. The project LLM generated the predictions evaluated in this study.
+The team used AI tools to help prepare and debug code, analyze results and prepare presentations. The project LLM generated the predictions evaluated in this study.
 
 This repository does not claim a deployed dashboard, measured inference cost, or a benchmarked Spark speedup. Original data and model usage remain subject to their providers' terms; no new blanket data license is asserted here.
