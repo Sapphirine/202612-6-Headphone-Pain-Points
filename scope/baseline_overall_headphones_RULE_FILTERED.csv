@@ -1,0 +1,6 @@
+﻿aspect,n_reviews,neg_reviews,complaint_rate,scope
+battery,17637,1096,0.06214208765663095,metadata_rules_v1_include_only
+sound,17637,3252,0.18438509950671883,metadata_rules_v1_include_only
+comfort,17637,3242,0.18381810965583717,metadata_rules_v1_include_only
+connectivity,17637,1391,0.07886828825764018,metadata_rules_v1_include_only
+durability,17637,2439,0.1382888246300391,metadata_rules_v1_include_only

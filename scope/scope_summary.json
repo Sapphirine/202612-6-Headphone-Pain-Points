@@ -1,0 +1,27 @@
+{
+  "all_product_scope": {
+    "uncertain": 1803,
+    "exclude": 3113,
+    "include": 5799
+  },
+  "all_review_scope": {
+    "include": 17637,
+    "exclude": 6644,
+    "uncertain": 3511
+  },
+  "sample_scope_by_split": {
+    "dev": {
+      "exclude": 28,
+      "include": 71,
+      "uncertain": 1
+    },
+    "test": {
+      "include": 224,
+      "exclude": 75,
+      "uncertain": 1
+    }
+  },
+  "metadata_matches": 10715,
+  "metadata_source": "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_Electronics.jsonl.gz",
+  "warning": "Rule-based product scope, not manual sentiment labels. Existing sample rows and split preserved, no replacements."
+}
